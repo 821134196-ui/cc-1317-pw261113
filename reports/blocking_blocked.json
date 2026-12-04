@@ -1,0 +1,212 @@
+{
+  "agrees_with_best": true,
+  "best": {
+    "pinned_path": "/tmp/reports/blocking_blocked/pinned/step_000240-40292b66.ckpt.json",
+    "previous_score": 0.01711503961313651,
+    "previous_step": 220,
+    "score": 0.016739801144027542,
+    "snapshot_digest": "40292b66e5a5",
+    "step": 240
+  },
+  "best_verified_from_pinned_bytes": true,
+  "budget_exceeded_events": 0,
+  "checkpoints_bytes_on_disk": 272214,
+  "checkpoints_on_disk": 24,
+  "config_digest": "63a670f6c02363b9f9bcfd3f08f772d4e3a40f251772254c937595b79496667d",
+  "disk_budget_bytes": 10000000,
+  "evicted_steps": [],
+  "expected_selections": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240
+  ],
+  "invalid": 0,
+  "ledger_events": 73,
+  "missing_results": [],
+  "never_saved_selected_steps": [],
+  "problems": [],
+  "reference_present": true,
+  "reference_score": 0.016739801144027542,
+  "reference_step": 240,
+  "restart": {
+    "blocked_before_restart": true,
+    "inflight_after_restart": 0,
+    "pending_after_restart": 0,
+    "processed_after_restart": 12,
+    "recovered_stale_leases": 0,
+    "restart_wall_s": 3.97,
+    "results_after_restart": 12
+  },
+  "results_by_step": {
+    "100": [
+      {
+        "attempt": 1,
+        "score": 0.01998188363943623,
+        "snapshot_digest": "38c1d8f4e02f",
+        "status": "ok"
+      }
+    ],
+    "120": [
+      {
+        "attempt": 1,
+        "score": 0.018715381105303606,
+        "snapshot_digest": "6312d92e3e59",
+        "status": "ok"
+      }
+    ],
+    "140": [
+      {
+        "attempt": 1,
+        "score": 0.019968388040631516,
+        "snapshot_digest": "d01b214e6bad",
+        "status": "ok"
+      }
+    ],
+    "160": [
+      {
+        "attempt": 1,
+        "score": 0.020218445340344598,
+        "snapshot_digest": "29468df62c9b",
+        "status": "ok"
+      }
+    ],
+    "180": [
+      {
+        "attempt": 1,
+        "score": 0.018660375522700164,
+        "snapshot_digest": "14e94620efba",
+        "status": "ok"
+      }
+    ],
+    "20": [
+      {
+        "attempt": 1,
+        "score": 0.058540701397034024,
+        "snapshot_digest": "00d8654c06d2",
+        "status": "ok"
+      }
+    ],
+    "200": [
+      {
+        "attempt": 1,
+        "score": 0.017498797205806323,
+        "snapshot_digest": "ffbd700f40e7",
+        "status": "ok"
+      }
+    ],
+    "220": [
+      {
+        "attempt": 1,
+        "score": 0.01711503961313651,
+        "snapshot_digest": "e52cdcbd47bf",
+        "status": "ok"
+      }
+    ],
+    "240": [
+      {
+        "attempt": 1,
+        "score": 0.016739801144027542,
+        "snapshot_digest": "40292b66e5a5",
+        "status": "ok"
+      }
+    ],
+    "40": [
+      {
+        "attempt": 1,
+        "score": 0.04100781877656933,
+        "snapshot_digest": "3fa9eb06b40c",
+        "status": "ok"
+      }
+    ],
+    "60": [
+      {
+        "attempt": 1,
+        "score": 0.029067342423625065,
+        "snapshot_digest": "569eb10da73a",
+        "status": "ok"
+      }
+    ],
+    "80": [
+      {
+        "attempt": 1,
+        "score": 0.02475441312335219,
+        "snapshot_digest": "a6b64bdcd17c",
+        "status": "ok"
+      }
+    ]
+  },
+  "results_present": 12,
+  "run_dir": "/tmp/reports/blocking_blocked",
+  "run_id": "blocking_blocked",
+  "save_every": 10,
+  "scored": 12,
+  "selected_count": 12,
+  "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+  "steps": 240,
+  "train_runtime": {
+    "blocked_file": true,
+    "checkpoints_on_disk": 24,
+    "config_digest": "63a670f6c02363b9f9bcfd3f08f772d4e3a40f251772254c937595b79496667d",
+    "inflight_at_block_end": 0,
+    "observed_at": "2026-12-04T01:34:46Z",
+    "pending_at_block_end": 12,
+    "results_at_block_end": 0,
+    "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+    "train_steps": 240,
+    "train_wall_s": 0.82,
+    "trainer_last_saved_step": 240,
+    "trainer_reported_elapsed_s": 0.5542,
+    "validator_killed": true,
+    "validator_output": ""
+  },
+  "trainer_final_checkpoint_verified": true,
+  "trainer_final_step": 240,
+  "trainer_resume_events": [],
+  "unavailable": 0,
+  "unavailable_steps": [],
+  "validate_every": null,
+  "validate_steps": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240
+  ],
+  "validator_events": [
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 0
+    },
+    {
+      "attempt": null,
+      "event": "validator_blocked",
+      "note": null,
+      "recovered_stale_leases": 0
+    },
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 0
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -1,0 +1,339 @@
+{
+  "agrees_with_best": true,
+  "best": {
+    "pinned_path": "/tmp/reports/cadence_frequent_budgeted/pinned/step_000240-31f49ce8.ckpt.json",
+    "previous_score": null,
+    "previous_step": null,
+    "score": 0.016739801144027542,
+    "snapshot_digest": "31f49ce868aa",
+    "step": 240
+  },
+  "best_verified_from_pinned_bytes": true,
+  "budget_exceeded_events": 0,
+  "checkpoints_bytes_on_disk": 68275,
+  "checkpoints_on_disk": 6,
+  "config_digest": "3cc6d538d072d6c1dd964aa5724e15e9cbec82d298afaacee51abf9591aa3ed1",
+  "disk_budget_bytes": 70000,
+  "evicted_steps": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100,
+    102,
+    104,
+    106,
+    108,
+    110,
+    112,
+    114,
+    116,
+    118,
+    120,
+    122,
+    124,
+    126,
+    128,
+    130,
+    132,
+    134,
+    136,
+    138,
+    140,
+    142,
+    144,
+    146,
+    148,
+    150,
+    152,
+    154,
+    156,
+    158,
+    160,
+    162,
+    164,
+    166,
+    168,
+    170,
+    172,
+    174,
+    176,
+    178,
+    180,
+    182,
+    184,
+    186,
+    188,
+    190,
+    192,
+    194,
+    196,
+    198,
+    200,
+    202,
+    204,
+    206,
+    208,
+    210,
+    212,
+    214,
+    216,
+    218,
+    220,
+    222,
+    224,
+    226,
+    228
+  ],
+  "expected_selections": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240
+  ],
+  "invalid": 0,
+  "ledger_events": 285,
+  "missing_results": [],
+  "never_saved_selected_steps": [],
+  "problems": [],
+  "reference_present": true,
+  "reference_score": 0.016739801144027542,
+  "reference_step": 240,
+  "restart": {
+    "blocked_before_restart": true,
+    "inflight_after_restart": 0,
+    "pending_after_restart": 0,
+    "processed_after_restart": 12,
+    "recovered_stale_leases": 0,
+    "restart_wall_s": 3.83,
+    "results_after_restart": 12
+  },
+  "results_by_step": {
+    "100": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "c40352c57380",
+        "status": "unavailable"
+      }
+    ],
+    "120": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "8fcdeacd07cc",
+        "status": "unavailable"
+      }
+    ],
+    "140": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "98cf43987981",
+        "status": "unavailable"
+      }
+    ],
+    "160": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "e89396e8ff17",
+        "status": "unavailable"
+      }
+    ],
+    "180": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "8588d64ba476",
+        "status": "unavailable"
+      }
+    ],
+    "20": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "b5d5085db502",
+        "status": "unavailable"
+      }
+    ],
+    "200": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "3aa3542e1bde",
+        "status": "unavailable"
+      }
+    ],
+    "220": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "883ab16f85f4",
+        "status": "unavailable"
+      }
+    ],
+    "240": [
+      {
+        "attempt": 1,
+        "score": 0.016739801144027542,
+        "snapshot_digest": "31f49ce868aa",
+        "status": "ok"
+      }
+    ],
+    "40": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "c0978839ad8a",
+        "status": "unavailable"
+      }
+    ],
+    "60": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "00d92e80c829",
+        "status": "unavailable"
+      }
+    ],
+    "80": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "468a395adffa",
+        "status": "unavailable"
+      }
+    ]
+  },
+  "results_present": 12,
+  "run_dir": "/tmp/reports/cadence_frequent_budgeted",
+  "run_id": "cadence_frequent_budgeted",
+  "save_every": 2,
+  "scored": 1,
+  "selected_count": 12,
+  "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+  "steps": 240,
+  "train_runtime": {
+    "blocked_file": true,
+    "checkpoints_on_disk": 6,
+    "config_digest": "3cc6d538d072d6c1dd964aa5724e15e9cbec82d298afaacee51abf9591aa3ed1",
+    "inflight_at_block_end": 0,
+    "observed_at": "2026-12-04T01:34:41Z",
+    "pending_at_block_end": 12,
+    "results_at_block_end": 0,
+    "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+    "train_steps": 240,
+    "train_wall_s": 3.78,
+    "trainer_last_saved_step": 240,
+    "trainer_reported_elapsed_s": 3.5354,
+    "validator_killed": true,
+    "validator_output": ""
+  },
+  "trainer_final_checkpoint_verified": true,
+  "trainer_final_step": 240,
+  "trainer_resume_events": [],
+  "unavailable": 11,
+  "unavailable_steps": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220
+  ],
+  "validate_every": null,
+  "validate_steps": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240
+  ],
+  "validator_events": [
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 0
+    },
+    {
+      "attempt": null,
+      "event": "validator_blocked",
+      "note": null,
+      "recovered_stale_leases": 0
+    },
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 0
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -1,0 +1,587 @@
+{
+  "all_pass": true,
+  "blocking": {
+    "checks": {
+      "best_step_unchanged_by_blocking": true,
+      "blocked_audit_passes": true,
+      "blocked_run_produced_no_results_until_restart": true,
+      "concurrent_audit_passes": true,
+      "restart_drained_every_selection": true,
+      "restart_recovered_no_stale_lease_here": true,
+      "trainer_final_step_unchanged": true,
+      "trainer_step_time_similar": true
+    },
+    "name": "validator_blocking_and_restart",
+    "pass": true,
+    "runs": {
+      "blocked": {
+        "best_score": 0.016739801144027542,
+        "best_step": 240,
+        "checkpoints_bytes_on_disk": 272214,
+        "checkpoints_on_disk": 24,
+        "disk_budget_bytes": 10000000,
+        "evicted_steps": [],
+        "invalid": 0,
+        "never_saved_selected_steps": [],
+        "problems": [],
+        "restart": {
+          "blocked_before_restart": true,
+          "inflight_after_restart": 0,
+          "pending_after_restart": 0,
+          "processed_after_restart": 12,
+          "recovered_stale_leases": 0,
+          "restart_wall_s": 3.97,
+          "results_after_restart": 12
+        },
+        "scored": 12,
+        "selected_count": 12,
+        "train_runtime": {
+          "blocked_file": true,
+          "checkpoints_on_disk": 24,
+          "config_digest": "63a670f6c02363b9f9bcfd3f08f772d4e3a40f251772254c937595b79496667d",
+          "inflight_at_block_end": 0,
+          "observed_at": "2026-12-04T01:34:46Z",
+          "pending_at_block_end": 12,
+          "results_at_block_end": 0,
+          "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+          "train_steps": 240,
+          "train_wall_s": 0.82,
+          "trainer_last_saved_step": 240,
+          "trainer_reported_elapsed_s": 0.5542,
+          "validator_killed": true,
+          "validator_output": ""
+        },
+        "trainer_final_step": 240,
+        "unavailable": 0,
+        "unavailable_steps": [],
+        "verdict": "PASS"
+      },
+      "concurrent": {
+        "best_score": 0.016739801144027542,
+        "best_step": 240,
+        "checkpoints_bytes_on_disk": 272286,
+        "checkpoints_on_disk": 24,
+        "disk_budget_bytes": 10000000,
+        "evicted_steps": [],
+        "invalid": 0,
+        "never_saved_selected_steps": [],
+        "problems": [],
+        "restart": null,
+        "scored": 12,
+        "selected_count": 12,
+        "train_runtime": {
+          "blocked_file": false,
+          "checkpoints_on_disk": 24,
+          "config_digest": "5d22cf9c90c3fb97c9807e55481968ba5704d2bd03b932731b54e918421bf240",
+          "inflight_at_block_end": 0,
+          "observed_at": "2026-12-04T01:36:26Z",
+          "pending_at_block_end": 0,
+          "results_at_block_end": 12,
+          "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+          "train_steps": 240,
+          "train_wall_s": 1.26,
+          "trainer_last_saved_step": 240,
+          "trainer_reported_elapsed_s": 0.9495,
+          "validator_killed": false,
+          "validator_output": ""
+        },
+        "trainer_final_step": 240,
+        "unavailable": 0,
+        "unavailable_steps": [],
+        "verdict": "PASS"
+      }
+    }
+  },
+  "cadence": {
+    "checks": {
+      "all_audits_pass": true,
+      "any_common_step_has_identical_score": true,
+      "budgeted_frequent_evicts_more_than_unbudgeted": true,
+      "budgeted_frequent_loses_selections": true,
+      "budgeted_frequent_stays_within_budget": true,
+      "frequent_budgeted_never_substitutes": true,
+      "frequent_more_bytes_than_interval": true,
+      "unbudgeted_cadences_score_every_selection": true
+    },
+    "common_steps": [
+      "240"
+    ],
+    "name": "save_cadence",
+    "pass": true,
+    "runs": {
+      "frequent": {
+        "best_score": 0.016739801144027542,
+        "best_step": 240,
+        "checkpoints_bytes_on_disk": 1360721,
+        "checkpoints_on_disk": 120,
+        "disk_budget_bytes": 10000000,
+        "evicted_steps": [],
+        "invalid": 0,
+        "never_saved_selected_steps": [],
+        "problems": [],
+        "restart": {
+          "blocked_before_restart": true,
+          "inflight_after_restart": 0,
+          "pending_after_restart": 0,
+          "processed_after_restart": 12,
+          "recovered_stale_leases": 0,
+          "restart_wall_s": 3.96,
+          "results_after_restart": 12
+        },
+        "scored": 12,
+        "selected_count": 12,
+        "train_runtime": {
+          "blocked_file": true,
+          "checkpoints_on_disk": 120,
+          "config_digest": "26c994e74d767aa8d3a15f9f31d3094c9be98613f4b95488080e2b12a2b8ac49",
+          "inflight_at_block_end": 0,
+          "observed_at": "2026-12-04T01:34:27Z",
+          "pending_at_block_end": 12,
+          "results_at_block_end": 0,
+          "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+          "train_steps": 240,
+          "train_wall_s": 2.82,
+          "trainer_last_saved_step": 240,
+          "trainer_reported_elapsed_s": 2.5612,
+          "validator_killed": true,
+          "validator_output": ""
+        },
+        "trainer_final_step": 240,
+        "unavailable": 0,
+        "unavailable_steps": [],
+        "verdict": "PASS"
+      },
+      "frequent_budgeted": {
+        "best_score": 0.016739801144027542,
+        "best_step": 240,
+        "checkpoints_bytes_on_disk": 68275,
+        "checkpoints_on_disk": 6,
+        "disk_budget_bytes": 70000,
+        "evicted_steps": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          56,
+          58,
+          60,
+          62,
+          64,
+          66,
+          68,
+          70,
+          72,
+          74,
+          76,
+          78,
+          80,
+          82,
+          84,
+          86,
+          88,
+          90,
+          92,
+          94,
+          96,
+          98,
+          100,
+          102,
+          104,
+          106,
+          108,
+          110,
+          112,
+          114,
+          116,
+          118,
+          120,
+          122,
+          124,
+          126,
+          128,
+          130,
+          132,
+          134,
+          136,
+          138,
+          140,
+          142,
+          144,
+          146,
+          148,
+          150,
+          152,
+          154,
+          156,
+          158,
+          160,
+          162,
+          164,
+          166,
+          168,
+          170,
+          172,
+          174,
+          176,
+          178,
+          180,
+          182,
+          184,
+          186,
+          188,
+          190,
+          192,
+          194,
+          196,
+          198,
+          200,
+          202,
+          204,
+          206,
+          208,
+          210,
+          212,
+          214,
+          216,
+          218,
+          220,
+          222,
+          224,
+          226,
+          228
+        ],
+        "invalid": 0,
+        "never_saved_selected_steps": [],
+        "problems": [],
+        "restart": {
+          "blocked_before_restart": true,
+          "inflight_after_restart": 0,
+          "pending_after_restart": 0,
+          "processed_after_restart": 12,
+          "recovered_stale_leases": 0,
+          "restart_wall_s": 3.83,
+          "results_after_restart": 12
+        },
+        "scored": 1,
+        "selected_count": 12,
+        "train_runtime": {
+          "blocked_file": true,
+          "checkpoints_on_disk": 6,
+          "config_digest": "3cc6d538d072d6c1dd964aa5724e15e9cbec82d298afaacee51abf9591aa3ed1",
+          "inflight_at_block_end": 0,
+          "observed_at": "2026-12-04T01:34:41Z",
+          "pending_at_block_end": 12,
+          "results_at_block_end": 0,
+          "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+          "train_steps": 240,
+          "train_wall_s": 3.78,
+          "trainer_last_saved_step": 240,
+          "trainer_reported_elapsed_s": 3.5354,
+          "validator_killed": true,
+          "validator_output": ""
+        },
+        "trainer_final_step": 240,
+        "unavailable": 11,
+        "unavailable_steps": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160,
+          180,
+          200,
+          220
+        ],
+        "verdict": "PASS"
+      },
+      "interval": {
+        "best_score": 0.016739801144027542,
+        "best_step": 240,
+        "checkpoints_bytes_on_disk": 272263,
+        "checkpoints_on_disk": 24,
+        "disk_budget_bytes": 10000000,
+        "evicted_steps": [],
+        "invalid": 0,
+        "never_saved_selected_steps": [],
+        "problems": [],
+        "restart": {
+          "blocked_before_restart": true,
+          "inflight_after_restart": 0,
+          "pending_after_restart": 0,
+          "processed_after_restart": 12,
+          "recovered_stale_leases": 0,
+          "restart_wall_s": 3.97,
+          "results_after_restart": 12
+        },
+        "scored": 12,
+        "selected_count": 12,
+        "train_runtime": {
+          "blocked_file": true,
+          "checkpoints_on_disk": 24,
+          "config_digest": "d9b8e088a31ab319eb5d12cffadc9d35751b6a5c07fcc7410f313b592aca2a6f",
+          "inflight_at_block_end": 0,
+          "observed_at": "2026-12-04T01:34:33Z",
+          "pending_at_block_end": 12,
+          "results_at_block_end": 0,
+          "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+          "train_steps": 240,
+          "train_wall_s": 0.87,
+          "trainer_last_saved_step": 240,
+          "trainer_reported_elapsed_s": 0.6071,
+          "validator_killed": true,
+          "validator_output": ""
+        },
+        "trainer_final_step": 240,
+        "unavailable": 0,
+        "unavailable_steps": [],
+        "verdict": "PASS"
+      }
+    },
+    "score_mismatch_steps": []
+  },
+  "elapsed_seconds": 146.7,
+  "generated_at": "2026-12-04T01:34:24Z",
+  "no_substitution": {
+    "cases": {
+      "altered_snapshot": {
+        "checks": {
+          "audit_recognises_tampering": true,
+          "marked_invalid": true,
+          "no_score_for_invalid": true,
+          "valid_selection_still_best": true
+        },
+        "observed": {
+          "best_step": 120,
+          "problems": [],
+          "processed": 6,
+          "step_100_result": [
+            {
+              "attempt": 1,
+              "score": null,
+              "snapshot_digest": "eef07c2c68fc",
+              "status": "invalid"
+            }
+          ],
+          "verdict": "PASS"
+        },
+        "pass": true
+      },
+      "evicted_before_validation": {
+        "checks": {
+          "audit_passes": true,
+          "best_is_later_valid_step": true,
+          "best_is_not_the_deleted_step": true,
+          "marked_unavailable": true,
+          "no_score_substituted": true
+        },
+        "observed": {
+          "best_step": 120,
+          "problems": [],
+          "processed": 6,
+          "step_120_result": [
+            {
+              "attempt": 1,
+              "score": 0.018715381105303606,
+              "snapshot_digest": "d5f2318bc7a5",
+              "status": "ok"
+            }
+          ],
+          "step_80_result": [
+            {
+              "attempt": 1,
+              "score": null,
+              "snapshot_digest": "6e2490565757",
+              "status": "unavailable"
+            }
+          ],
+          "verdict": "PASS"
+        },
+        "pass": true
+      },
+      "trainer_state_evicted": {
+        "checks": {
+          "error_names_eviction": true,
+          "refused_to_resume": true,
+          "reports_snapshot_unavailable": true
+        },
+        "observed": {
+          "exit_code": 1,
+          "state_unchanged": 60,
+          "stderr_tail": "ckptpipe.checkpoint.SnapshotUnavailable: cannot resume: checkpoint for next_step 60 was evicted; refusing to substitute a newer snapshot"
+        },
+        "pass": true
+      }
+    },
+    "name": "no_substitution_negative_controls",
+    "pass": true
+  },
+  "trainer_crash": {
+    "checks": {
+      "all_scores_match_reference": true,
+      "audit_passes": true,
+      "best_score_matches_reference": true,
+      "best_step_matches_reference": true,
+      "kill_was_mid_run": true,
+      "resumed_final_step": true,
+      "training_was_resumed": true
+    },
+    "killed_at": {
+      "checkpoints": 6,
+      "lineage": "resumed",
+      "state_next_step": 120
+    },
+    "name": "trainer_crash_and_resume",
+    "pass": true,
+    "reference_best": {
+      "pinned_path": "/tmp/reports/trainer_reference/pinned/step_000260-588a2520.ckpt.json",
+      "previous_score": 0.016739801144027542,
+      "previous_step": 240,
+      "score": 0.016527266510573645,
+      "snapshot_digest": "588a252056e5",
+      "step": 260
+    },
+    "resume": {
+      "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+      "elapsed_seconds": 0.3996,
+      "final_step": 300,
+      "final_train_loss": 0.00893873569189274,
+      "last_saved": {
+        "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+        "name": "step_000300-9d894b36.ckpt.json",
+        "path": "/tmp/reports/trainer_crash/checkpoints/step_000300-9d894b36.ckpt.json",
+        "sha256": "eb37f211d89bc87d3f4a279b52fe49b118b669d7e6a44e4487866d82a57bd328",
+        "size": 11373,
+        "snapshot_digest": "9d894b368ed273568d13752c5d55251cf85110fbb5d947c798dd3619292b2441",
+        "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+        "step": 300
+      },
+      "lineage": "resumed",
+      "resume_note": null,
+      "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+      "steps_done": 180
+    },
+    "resumed_best": {
+      "pinned_path": "/tmp/reports/trainer_crash/pinned/step_000260-6449f748.ckpt.json",
+      "previous_score": 0.016739801144027542,
+      "previous_step": 240,
+      "score": 0.016527266510573645,
+      "snapshot_digest": "6449f748972e",
+      "step": 260
+    },
+    "run": {
+      "best_score": 0.016527266510573645,
+      "best_step": 260,
+      "checkpoints_bytes_on_disk": 170210,
+      "checkpoints_on_disk": 15,
+      "disk_budget_bytes": 10000000,
+      "evicted_steps": [],
+      "invalid": 0,
+      "never_saved_selected_steps": [],
+      "problems": [],
+      "restart": null,
+      "scored": 15,
+      "selected_count": 15,
+      "train_runtime": {
+        "killed_at": {
+          "checkpoints": 6,
+          "lineage": "resumed",
+          "state_next_step": 120
+        },
+        "resume": {
+          "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+          "elapsed_seconds": 0.3996,
+          "final_step": 300,
+          "final_train_loss": 0.00893873569189274,
+          "last_saved": {
+            "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+            "name": "step_000300-9d894b36.ckpt.json",
+            "path": "/tmp/reports/trainer_crash/checkpoints/step_000300-9d894b36.ckpt.json",
+            "sha256": "eb37f211d89bc87d3f4a279b52fe49b118b669d7e6a44e4487866d82a57bd328",
+            "size": 11373,
+            "snapshot_digest": "9d894b368ed273568d13752c5d55251cf85110fbb5d947c798dd3619292b2441",
+            "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+            "step": 300
+          },
+          "lineage": "resumed",
+          "resume_note": null,
+          "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+          "steps_done": 180
+        }
+      },
+      "trainer_final_step": 300,
+      "unavailable": 0,
+      "unavailable_steps": [],
+      "verdict": "PASS"
+    },
+    "score_mismatch_steps": []
+  },
+  "validator_crash": {
+    "checks": {
+      "all_selections_have_results": true,
+      "attempts_reflect_the_crash": true,
+      "audit_passes": true,
+      "crash_happened_with_a_lease_out": true,
+      "no_lease_left_after_restart": true,
+      "restart_recovered_the_lease": true
+    },
+    "name": "validator_crash_mid_lease",
+    "pass": true,
+    "run": {
+      "best_score": 0.016739801144027542,
+      "best_step": 240,
+      "checkpoints_bytes_on_disk": 272190,
+      "checkpoints_on_disk": 24,
+      "disk_budget_bytes": 10000000,
+      "evicted_steps": [],
+      "invalid": 0,
+      "never_saved_selected_steps": [],
+      "problems": [],
+      "restart": {
+        "blocked_before_restart": false,
+        "inflight_after_restart": 0,
+        "pending_after_restart": 0,
+        "processed_after_restart": 12,
+        "recovered_stale_leases": 1,
+        "restart_wall_s": 3.81,
+        "results_after_restart": 12
+      },
+      "scored": 12,
+      "selected_count": 12,
+      "train_runtime": {
+        "inflight_at_kill": 1,
+        "pending_at_kill": 11,
+        "results_at_kill": 0
+      },
+      "trainer_final_step": 240,
+      "unavailable": 0,
+      "unavailable_steps": [],
+      "verdict": "PASS"
+    }
+  }
+}

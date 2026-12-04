@@ -1,0 +1,234 @@
+{
+  "agrees_with_best": false,
+  "best": {
+    "pinned_path": "/tmp/reports/trainer_crash/pinned/step_000260-6449f748.ckpt.json",
+    "previous_score": 0.016739801144027542,
+    "previous_step": 240,
+    "score": 0.016527266510573645,
+    "snapshot_digest": "6449f748972e",
+    "step": 260
+  },
+  "best_verified_from_pinned_bytes": true,
+  "budget_exceeded_events": 0,
+  "checkpoints_bytes_on_disk": 170210,
+  "checkpoints_on_disk": 15,
+  "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+  "disk_budget_bytes": 10000000,
+  "evicted_steps": [],
+  "expected_selections": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240,
+    260,
+    280,
+    300
+  ],
+  "invalid": 0,
+  "ledger_events": 73,
+  "missing_results": [],
+  "never_saved_selected_steps": [],
+  "problems": [],
+  "reference_present": true,
+  "reference_score": 0.01663940647183262,
+  "reference_step": 300,
+  "results_by_step": {
+    "100": [
+      {
+        "attempt": 1,
+        "score": 0.01998188363943623,
+        "snapshot_digest": "c5602c8cdaa9",
+        "status": "ok"
+      }
+    ],
+    "120": [
+      {
+        "attempt": 1,
+        "score": 0.018715381105303606,
+        "snapshot_digest": "08da67815a62",
+        "status": "ok"
+      }
+    ],
+    "140": [
+      {
+        "attempt": 1,
+        "score": 0.019968388040631516,
+        "snapshot_digest": "186e323f1a68",
+        "status": "ok"
+      }
+    ],
+    "160": [
+      {
+        "attempt": 1,
+        "score": 0.020218445340344598,
+        "snapshot_digest": "96d4ae742ac2",
+        "status": "ok"
+      }
+    ],
+    "180": [
+      {
+        "attempt": 1,
+        "score": 0.018660375522700164,
+        "snapshot_digest": "fbcacd6258d3",
+        "status": "ok"
+      }
+    ],
+    "20": [
+      {
+        "attempt": 1,
+        "score": 0.058540701397034024,
+        "snapshot_digest": "680b5b654f66",
+        "status": "ok"
+      }
+    ],
+    "200": [
+      {
+        "attempt": 1,
+        "score": 0.017498797205806323,
+        "snapshot_digest": "a1ddfa5c6cb0",
+        "status": "ok"
+      }
+    ],
+    "220": [
+      {
+        "attempt": 1,
+        "score": 0.01711503961313651,
+        "snapshot_digest": "8956ed12be7a",
+        "status": "ok"
+      }
+    ],
+    "240": [
+      {
+        "attempt": 1,
+        "score": 0.016739801144027542,
+        "snapshot_digest": "ca20d445c324",
+        "status": "ok"
+      }
+    ],
+    "260": [
+      {
+        "attempt": 1,
+        "score": 0.016527266510573645,
+        "snapshot_digest": "6449f748972e",
+        "status": "ok"
+      }
+    ],
+    "280": [
+      {
+        "attempt": 1,
+        "score": 0.01656486752741237,
+        "snapshot_digest": "7a9e2fc53a4e",
+        "status": "ok"
+      }
+    ],
+    "300": [
+      {
+        "attempt": 1,
+        "score": 0.01663940647183262,
+        "snapshot_digest": "9d894b368ed2",
+        "status": "ok"
+      }
+    ],
+    "40": [
+      {
+        "attempt": 1,
+        "score": 0.04100781877656933,
+        "snapshot_digest": "ff583fd7667a",
+        "status": "ok"
+      }
+    ],
+    "60": [
+      {
+        "attempt": 1,
+        "score": 0.029067342423625065,
+        "snapshot_digest": "ab69640e66fa",
+        "status": "ok"
+      }
+    ],
+    "80": [
+      {
+        "attempt": 1,
+        "score": 0.02475441312335219,
+        "snapshot_digest": "654bd456d6f8",
+        "status": "ok"
+      }
+    ]
+  },
+  "results_present": 15,
+  "run_dir": "/tmp/reports/trainer_crash",
+  "run_id": "trainer_crash",
+  "save_every": 20,
+  "scored": 15,
+  "selected_count": 15,
+  "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+  "steps": 300,
+  "train_runtime": {
+    "killed_at": {
+      "checkpoints": 6,
+      "lineage": "resumed",
+      "state_next_step": 120
+    },
+    "resume": {
+      "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+      "elapsed_seconds": 0.3996,
+      "final_step": 300,
+      "final_train_loss": 0.00893873569189274,
+      "last_saved": {
+        "config_digest": "41dfb6649762cf0034fae6ab80b4f5ab33d2335fdd9decb3e63c56363f9c97f2",
+        "name": "step_000300-9d894b36.ckpt.json",
+        "path": "/tmp/reports/trainer_crash/checkpoints/step_000300-9d894b36.ckpt.json",
+        "sha256": "eb37f211d89bc87d3f4a279b52fe49b118b669d7e6a44e4487866d82a57bd328",
+        "size": 11373,
+        "snapshot_digest": "9d894b368ed273568d13752c5d55251cf85110fbb5d947c798dd3619292b2441",
+        "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+        "step": 300
+      },
+      "lineage": "resumed",
+      "resume_note": null,
+      "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+      "steps_done": 180
+    }
+  },
+  "trainer_final_checkpoint_verified": true,
+  "trainer_final_step": 300,
+  "trainer_resume_events": [
+    "trained_resumed"
+  ],
+  "unavailable": 0,
+  "unavailable_steps": [],
+  "validate_every": null,
+  "validate_steps": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240,
+    260,
+    280,
+    300
+  ],
+  "validator_events": [
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 0
+    }
+  ],
+  "verdict": "PASS"
+}

@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "audit_recognises_tampering": true,
+    "marked_invalid": true,
+    "no_score_for_invalid": true,
+    "valid_selection_still_best": true
+  },
+  "observed": {
+    "best_step": 120,
+    "problems": [],
+    "processed": 6,
+    "step_100_result": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "eef07c2c68fc",
+        "status": "invalid"
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "pass": true
+}

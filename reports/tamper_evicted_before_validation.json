@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "audit_passes": true,
+    "best_is_later_valid_step": true,
+    "best_is_not_the_deleted_step": true,
+    "marked_unavailable": true,
+    "no_score_substituted": true
+  },
+  "observed": {
+    "best_step": 120,
+    "problems": [],
+    "processed": 6,
+    "step_120_result": [
+      {
+        "attempt": 1,
+        "score": 0.018715381105303606,
+        "snapshot_digest": "d5f2318bc7a5",
+        "status": "ok"
+      }
+    ],
+    "step_80_result": [
+      {
+        "attempt": 1,
+        "score": null,
+        "snapshot_digest": "6e2490565757",
+        "status": "unavailable"
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "pass": true
+}

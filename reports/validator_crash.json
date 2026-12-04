@@ -1,0 +1,201 @@
+{
+  "agrees_with_best": true,
+  "best": {
+    "pinned_path": "/tmp/reports/validator_crash/pinned/step_000240-199b6a59.ckpt.json",
+    "previous_score": 0.01711503961313651,
+    "previous_step": 220,
+    "score": 0.016739801144027542,
+    "snapshot_digest": "199b6a59f910",
+    "step": 240
+  },
+  "best_verified_from_pinned_bytes": true,
+  "budget_exceeded_events": 0,
+  "checkpoints_bytes_on_disk": 272190,
+  "checkpoints_on_disk": 24,
+  "config_digest": "83dd7f15262ac5f20dc6d5d08ec68badf564956defb53a7789b37cb812c69690",
+  "disk_budget_bytes": 10000000,
+  "evicted_steps": [],
+  "expected_selections": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240
+  ],
+  "invalid": 0,
+  "ledger_events": 74,
+  "missing_results": [],
+  "never_saved_selected_steps": [],
+  "problems": [],
+  "reference_present": true,
+  "reference_score": 0.016739801144027542,
+  "reference_step": 240,
+  "restart": {
+    "blocked_before_restart": false,
+    "inflight_after_restart": 0,
+    "pending_after_restart": 0,
+    "processed_after_restart": 12,
+    "recovered_stale_leases": 1,
+    "restart_wall_s": 3.81,
+    "results_after_restart": 12
+  },
+  "results_by_step": {
+    "100": [
+      {
+        "attempt": 1,
+        "score": 0.01998188363943623,
+        "snapshot_digest": "3dd4b6d6d36b",
+        "status": "ok"
+      }
+    ],
+    "120": [
+      {
+        "attempt": 1,
+        "score": 0.018715381105303606,
+        "snapshot_digest": "90ebeef14544",
+        "status": "ok"
+      }
+    ],
+    "140": [
+      {
+        "attempt": 1,
+        "score": 0.019968388040631516,
+        "snapshot_digest": "7a97b8c76595",
+        "status": "ok"
+      }
+    ],
+    "160": [
+      {
+        "attempt": 1,
+        "score": 0.020218445340344598,
+        "snapshot_digest": "bf3a395c6939",
+        "status": "ok"
+      }
+    ],
+    "180": [
+      {
+        "attempt": 1,
+        "score": 0.018660375522700164,
+        "snapshot_digest": "64abcbc49bc9",
+        "status": "ok"
+      }
+    ],
+    "20": [
+      {
+        "attempt": 2,
+        "score": 0.058540701397034024,
+        "snapshot_digest": "b1cbd57486bb",
+        "status": "ok"
+      }
+    ],
+    "200": [
+      {
+        "attempt": 1,
+        "score": 0.017498797205806323,
+        "snapshot_digest": "b6826c104f46",
+        "status": "ok"
+      }
+    ],
+    "220": [
+      {
+        "attempt": 1,
+        "score": 0.01711503961313651,
+        "snapshot_digest": "0aa57bcfb9e2",
+        "status": "ok"
+      }
+    ],
+    "240": [
+      {
+        "attempt": 1,
+        "score": 0.016739801144027542,
+        "snapshot_digest": "199b6a59f910",
+        "status": "ok"
+      }
+    ],
+    "40": [
+      {
+        "attempt": 1,
+        "score": 0.04100781877656933,
+        "snapshot_digest": "0f833031d846",
+        "status": "ok"
+      }
+    ],
+    "60": [
+      {
+        "attempt": 1,
+        "score": 0.029067342423625065,
+        "snapshot_digest": "6dedddb08430",
+        "status": "ok"
+      }
+    ],
+    "80": [
+      {
+        "attempt": 1,
+        "score": 0.02475441312335219,
+        "snapshot_digest": "f0db05c5e35d",
+        "status": "ok"
+      }
+    ]
+  },
+  "results_present": 12,
+  "run_dir": "/tmp/reports/validator_crash",
+  "run_id": "validator_crash",
+  "save_every": 10,
+  "scored": 12,
+  "selected_count": 12,
+  "split_digest": "41e5630341b76cba0fb29ca25a981a0b68db18b5eeaff4c15d7a4ac64934b797",
+  "steps": 240,
+  "train_runtime": {
+    "inflight_at_kill": 1,
+    "pending_at_kill": 11,
+    "results_at_kill": 0
+  },
+  "trainer_final_checkpoint_verified": true,
+  "trainer_final_step": 240,
+  "trainer_resume_events": [],
+  "unavailable": 0,
+  "unavailable_steps": [],
+  "validate_every": null,
+  "validate_steps": [
+    20,
+    40,
+    60,
+    80,
+    100,
+    120,
+    140,
+    160,
+    180,
+    200,
+    220,
+    240
+  ],
+  "validator_events": [
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 0
+    },
+    {
+      "attempt": 1,
+      "event": "attempt_recovered",
+      "note": "lease was held by a validator that stopped; re-queued",
+      "recovered_stale_leases": null
+    },
+    {
+      "attempt": null,
+      "event": "validator_started",
+      "note": null,
+      "recovered_stale_leases": 1
+    }
+  ],
+  "verdict": "PASS"
+}

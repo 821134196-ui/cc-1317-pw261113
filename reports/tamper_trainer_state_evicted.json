@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "error_names_eviction": true,
+    "refused_to_resume": true,
+    "reports_snapshot_unavailable": true
+  },
+  "observed": {
+    "exit_code": 1,
+    "state_unchanged": 60,
+    "stderr_tail": "ckptpipe.checkpoint.SnapshotUnavailable: cannot resume: checkpoint for next_step 60 was evicted; refusing to substitute a newer snapshot"
+  },
+  "pass": true
+}
